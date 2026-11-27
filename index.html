@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김우리 | Security Consultant Portfolio</title>
+<meta name="description" content="구축에서 검증으로, 검증에서 개선으로 나아가는 보안 컨설턴트 지망생 김우리의 포트폴리오입니다.">
+<meta property="og:title" content="김우리 | Security Consultant Portfolio">
+<meta property="og:description" content="구축에서 검증으로, 검증에서 개선으로 나아가는 보안 컨설턴트, 김우리입니다.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f4d'/%3E%3Cpath d='M32 12l16 6v12c0 11-7 19-16 22-9-3-16-11-16-22V18z' fill='none' stroke='%237fb2ff' stroke-width='4'/%3E%3Cpath d='M25 32l5 5 10-11' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M8.5 11h5M11 8.5v5"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5a4 4 0 0 0-2-2z"/><path d="M5 5l3 3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14c2.4.2 4 1.7 4.5 4.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo"><span class="nav__mark">W</span><span>Kim Woori</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#competencies">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#training">Training</a>
+      <a href="#university">University</a>
+      <a href="#highschool">High School</a>
+      <a href="#vision">Vision</a>
+    </nav>
+    <a href="mailto:oy699111@gmail.com" class="nav__cta">Contact</a>
+    <button class="nav__toggle" id="navToggle" aria-label="메뉴 열기"><span></span><span></span></button>
+  </div>
+  <div class="nav__progress" id="progress"></div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero__grid"></div>
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow mono">Security Consultant Portfolio</p>
+      <h1 class="hero__title">
+        <span class="line">구축에서 <em>검증</em>으로,</span>
+        <span class="line">검증에서 <em>개선</em>으로.</span>
+      </h1>
+      <p class="hero__lead">시스템과 네트워크를 직접 구축하고, 공격자의 시선으로 검증하며, 보안 기준에 근거해 개선 방향을 제시하는 보안 컨설턴트 지망생 <strong>김우리</strong>입니다.</p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">프로젝트 보기 <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="#about" class="btn btn--ghost">About Me</a>
+      </div>
+    </div>
+    <div class="hero__panel">
+      <div class="term">
+        <div class="term__bar"><i></i><i></i><i></i><span class="mono">woori@secu:~</span></div>
+        <div class="term__body mono" id="term">
+          <p><span class="p">$</span> whoami</p>
+          <p class="o">kim_woori · security consultant (aspiring)</p>
+          <p><span class="p">$</span> cat pipeline.txt</p>
+          <p class="o">[01] BUILD &nbsp;&nbsp;→ ESXi · pfSense · VyOS · IDS/IPS</p>
+          <p class="o">[02] VERIFY &nbsp;→ Web/Network PenTest · KISA Guide</p>
+          <p class="o">[03] IMPROVE → PowerShell 진단 자동화 · W_Check</p>
+          <p><span class="p">$</span> <span class="cursor"></span></p>
+        </div>
+      </div>
+      <ul class="stats">
+        <li><b>3</b><span>실무 프로젝트<br>조장 수행</span></li>
+        <li><b>90<small>명</small></b><span>SW 동아리<br>회장 경험</span></li>
+        <li><b>3<small>초</small></b><span>Failover 후<br>통신 복구 검증</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num mono">00</span>
+      <h2>About Me</h2>
+      <p>저를 소개합니다</p>
+    </div>
+    <div class="about">
+      <aside class="profile reveal">
+        <div class="profile__photo"><img src="assets/img/profile.webp" alt="김우리 프로필 사진"></div>
+        <h3>김우리 <span>Kim Woori</span></h3>
+        <p class="profile__role">보안 컨설턴트 지망생</p>
+        <ul class="profile__info">
+          <li><svg class="ic"><use href="#i-phone"/></svg><a href="tel:01046035306">010-4603-5306</a></li>
+          <li><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:oy699111@gmail.com">oy699111@gmail.com</a></li>
+          <li><svg class="ic"><use href="#i-cal"/></svg>2004.04.17</li>
+          <li><svg class="ic"><use href="#i-github"/></svg><a href="https://github.com/woori04" target="_blank" rel="noopener">github.com/woori04</a></li>
+          <li><svg class="ic"><use href="#i-book"/></svg><a href="https://woori04.github.io" target="_blank" rel="noopener">woori04.github.io</a></li>
+        </ul>
+      </aside>
+      <div class="about__body reveal">
+        <p class="motto">꾸준하게,<br>확신 있게,<br><span>근거 있게.</span></p>
+        <div class="about__desc">
+          <p>새로운 기술을 배우는 것에서 그치지 않고, 직접 적용하며 문제의 원인을 이해하고자 노력해 왔습니다.</p>
+          <p>시스템 및 네트워크 구축, 취약점 분석과 진단 자동화 경험을 통해 기술적 근거를 바탕으로 문제를 해결하는 역량을 길러왔습니다.</p>
+          <p>지속적인 학습과 책임감 있는 자세를 바탕으로 실질적인 보안 개선을 제시하고, 동료와 함께 성장하는 보안 컨설턴트가 되고자 합니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-head reveal" id="education">
+      <h3>Education &amp; Training</h3>
+      <p>보안 컨설턴트의 기반이 된 배움의 여정</p>
+    </div>
+    <ol class="timeline">
+      <li class="reveal">
+        <div class="timeline__date mono">2020.03 – 2023.01</div>
+        <div class="timeline__card">
+          <h4>포천고등학교 <span>일반고 SW특성반</span></h4>
+          <ul class="checks">
+            <li>약 90명 규모의 SW 동아리 회장</li>
+            <li>교육 자료 제작 및 후배 교육</li>
+          </ul>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="timeline__date mono">2023.03 – 2027.08 <em>졸업 예정</em></div>
+        <div class="timeline__card">
+          <h4>성공회대학교 <span>정보통신공학 · 인공지능 복수전공</span></h4>
+          <ul class="checks">
+            <li>보안 동아리 운영진 활동 및 정보보안 기술(웹 해킹, 디지털 포렌식 등) 학습</li>
+            <li>시스템, 네트워크 및 프로그래밍 교육과정 학습</li>
+          </ul>
+        </div>
+      </li>
+      <li class="reveal is-current">
+        <div class="timeline__date mono">2026.07 – 2026.12 <em>수료 예정</em></div>
+        <div class="timeline__card">
+          <h4>ESTsoft 인프라 보안 <span>인프라 보안 14기 교육과정</span></h4>
+          <ul class="checks">
+            <li>시스템 및 네트워크 보안 실무 교육</li>
+            <li>인프라 구축, 보안 위협 대응 및 취약점 진단</li>
+            <li>실무 프로젝트 3회 조장 수행</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--tint" id="competencies">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num mono">01</span>
+      <h2>Core Competencies</h2>
+      <p>핵심 역량 및 직무 적합성</p>
+    </div>
+    <div class="comp">
+      <article class="comp__card reveal">
+        <div class="comp__icon"><svg class="ic"><use href="#i-server"/></svg></div>
+        <h3>인프라 보안 구축 역량</h3>
+        <p>보안성과 가용성을 고려한 인프라 설계 및 구축</p>
+        <ul class="tags">
+          <li>VMware ESXi 가상화</li><li>pfSense / VyOS</li><li>방화벽 정책 설정 및 이중화</li><li>Snort / Suricata</li><li>IDS/IPS 구축</li><li>네트워크 보안 환경 구성</li>
+        </ul>
+      </article>
+      <article class="comp__card reveal">
+        <div class="comp__icon"><svg class="ic"><use href="#i-search"/></svg></div>
+        <h3>취약점 분석 및 진단 역량</h3>
+        <p>보안 기준에 기반한 취약점 분석 및 점검 자동화</p>
+        <ul class="tags">
+          <li>Windows / Linux</li><li>웹 취약점 분석 실습</li><li>디지털 포렌식</li><li>PowerShell 스크립트</li><li>KISA 취약점 진단 가이드</li><li>취약점 점검 자동화</li>
+        </ul>
+      </article>
+      <article class="comp__card reveal">
+        <div class="comp__icon"><svg class="ic"><use href="#i-tool"/></svg></div>
+        <h3>기술적 문제 해결 역량</h3>
+        <p>기술적 문제의 원인 분석 및 검증을 통한 해결 방안 도출</p>
+        <ul class="tags">
+          <li>시스템 트러블슈팅</li><li>로그 및 설정 분석</li><li>장애 및 오류 원인 분석</li><li>보안 정책 동작 검증</li><li>테스트 환경 구축</li><li>기능 개선 및 검증</li>
+        </ul>
+      </article>
+      <article class="comp__card reveal">
+        <div class="comp__icon"><svg class="ic"><use href="#i-users"/></svg></div>
+        <h3>리더십 및 커뮤니케이션 역량</h3>
+        <p>팀 운영 경험을 기반으로 한 기술 전달 및 협업 수행</p>
+        <ul class="tags">
+          <li>90명 규모 SW 동아리 회장</li><li>대학교 보안 동아리 운영진</li><li>교육 자료 제작 및 후배 교육</li><li>인프라 보안 프로젝트 3회 조장</li><li>프로젝트 일정 및 역할 관리</li><li>기술 문서 작성 및 발표</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="projects">
+  <div class="container">
+    <div class="sec-head sec-head--light reveal">
+      <span class="sec-num mono">02</span>
+      <h2>Projects</h2>
+      <p>ESTsoft 인프라 보안 14기 · 실무 프로젝트 3회 조장 수행</p>
+    </div>
+    <div class="pj-nav reveal">
+      <a href="#project1" class="pj-nav__item"><span class="mono">P01</span><b>모의해킹 대응 웹 구축</b><small>Web · PenTest</small></a>
+      <a href="#project2" class="pj-nav__item"><span class="mono">P02</span><b>기업 보안 인프라 구축 및 검증</b><small>ESXi · Firewall · IDS/IPS</small></a>
+      <a href="#project3" class="pj-nav__item"><span class="mono">P03</span><b>통합 취약점 진단 자동화 플랫폼</b><small>PowerShell · KISA</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="project" id="project1">
+  <div class="container">
+    <div class="project__head reveal">
+      <div class="project__label mono">Project 01</div>
+      <h2>모의해킹 대응 웹 구축 프로젝트</h2>
+      <p class="project__sub">SECU COMPANY | 웹 서비스 구축 및 취약점 분석</p>
+      <ul class="meta">
+        <li><svg class="ic"><use href="#i-cal"/></svg>2026.08.22 – 2026.09.01</li>
+        <li><svg class="ic"><use href="#i-users"/></svg>4인 팀 프로젝트</li>
+        <li class="meta__lead"><svg class="ic"><use href="#i-flag"/></svg>Project Leader</li>
+      </ul>
+    </div>
+
+    <div class="project__summary reveal">
+      <figure class="shot shot--hero"><img src="assets/img/p1-main.webp" alt="SECU COMPANY 메인 페이지" loading="lazy"><figcaption>SECU COMPANY 메인 페이지</figcaption></figure>
+      <div class="summary">
+        <div class="summary__block">
+          <h4>프로젝트 개요</h4>
+          <p>가상 기업의 통합 웹 서비스를 구축하고 웹 취약점 분석 및 모의해킹을 수행하는 프로젝트</p>
+        </div>
+        <div class="summary__cols">
+          <div class="summary__block">
+            <h4>주요 구현 기능</h4>
+            <ul class="dots"><li>회원 및 관리자 기능</li><li>쇼핑몰 및 주문 관리</li><li>커뮤니티 서비스</li><li>DB 연동 및 권한 관리</li></ul>
+          </div>
+          <div class="summary__block">
+            <h4>담당 역할 <span class="badge">조장</span></h4>
+            <ul class="dots"><li>프로젝트 기획 및 일정 관리</li><li>웹 서비스 개발 및 기능 통합</li><li>DB 구축 및 연동 오류 해결</li><li>취약점 분석 및 기능 검증</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs reveal" data-tabs>
+      <div class="tabs__list" role="tablist">
+        <button class="is-active" data-tab="p1-env">구성 및 개발 환경</button>
+        <button data-tab="p1-feat">주요 기능</button>
+        <button data-tab="p1-vuln">취약점 분석 · 모의해킹</button>
+        <button data-tab="p1-ops">프로젝트 운영</button>
+        <button data-tab="p1-trouble">문제 해결 및 성장</button>
+      </div>
+
+      <div class="tabs__panel is-active" id="p1-env">
+        <div class="split">
+          <div class="stack-grid">
+            <div class="stack"><h5>OS / Environment</h5><p class="stack__tech">Windows 11, XAMPP</p><ul class="dots"><li>로컬 웹 서버 환경 구축</li><li>개발 및 테스트 환경 구성</li></ul></div>
+            <div class="stack"><h5>Frontend</h5><p class="stack__tech">HTML5, CSS3, Bootstrap</p><ul class="dots"><li>웹 서비스 UI 구현</li><li>공통 레이아웃 및 스타일 구성</li></ul></div>
+            <div class="stack"><h5>Backend / Database</h5><p class="stack__tech">PHP, MySQL, phpMyAdmin</p><ul class="dots"><li>서비스 로직 및 DB 연동</li><li>사용자 인증 및 세션 관리</li></ul></div>
+            <div class="stack"><h5>Development Tools</h5><p class="stack__tech">VS Code, Discord</p><ul class="dots"><li>소스 코드 작성 및 관리</li><li>Discord 기반 업무 소통</li></ul></div>
+          </div>
+          <figure class="shot"><img src="assets/img/p1-arch.webp" alt="웹 서비스 구성도" loading="lazy"><figcaption>서비스 구성: 사용자/관리자 → Apache → PHP → MySQL</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p1-feat">
+        <div class="gallery gallery--2">
+          <figure class="shot"><img src="assets/img/p1-shop.webp" alt="쇼핑몰 및 주문 시스템" loading="lazy"><figcaption><b>쇼핑몰 및 주문 시스템</b>상품 조회, 주문 및 데이터 처리</figcaption></figure>
+          <figure class="shot"><img src="assets/img/p1-login.webp" alt="회원 및 인증 시스템" loading="lazy"><figcaption><b>회원 및 인증 시스템</b>회원가입, 로그인 및 세션 관리</figcaption></figure>
+          <figure class="shot"><img src="assets/img/p1-board.webp" alt="커뮤니티 서비스" loading="lazy"><figcaption><b>커뮤니티 서비스</b>게시글 작성, 조회 및 관리</figcaption></figure>
+          <figure class="shot"><img src="assets/img/p1-admin.webp" alt="관리자 시스템" loading="lazy"><figcaption><b>관리자 시스템</b>관리자 접근 권한 및 서비스 관리</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p1-vuln">
+        <div class="split split--wide">
+          <div>
+            <div class="summary__block">
+              <h4>취약점 분석 목적</h4>
+              <p>구축한 웹 서비스를 대상으로 보안 취약점의 발생 원인 및 공격 영향을 분석</p>
+            </div>
+            <div class="summary__block">
+              <h4>주요 진단 항목</h4>
+              <ul class="chips mono"><li>Directory Listing</li><li>Brute Force</li><li>SQL Injection</li><li>XSS</li><li>CSRF</li><li>File Inclusion</li><li>WebShell</li></ul>
+            </div>
+            <div class="summary__block">
+              <h4>수행 결과</h4>
+              <ul class="dots"><li>취약점 발생 원인 분석</li><li>모의해킹을 통한 취약점 재현</li><li>공격 결과 및 보안 영향 확인</li></ul>
+            </div>
+          </div>
+          <div class="gallery gallery--2">
+            <figure class="shot"><img src="assets/img/p1-sqli.webp" alt="SQL Injection 취약점 실습" loading="lazy"><figcaption>SQL Injection 취약점 실습</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p1-sqli-code.webp" alt="SQL Injection 취약 코드" loading="lazy"><figcaption>취약 코드 분석</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p1-xss.webp" alt="XSS 취약점 실습" loading="lazy"><figcaption>XSS 취약점 실습</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p1-xss-code.webp" alt="XSS 취약 코드" loading="lazy"><figcaption>취약 코드 분석</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p1-ops">
+        <div class="split split--wide">
+          <div>
+            <div class="summary__block"><h4>프로젝트 기획 및 운영</h4><ul class="dots"><li>프로젝트 주제 및 개발 방향 설정</li><li>개발 일정 수립</li><li>팀원별 역할 및 업무 분배</li></ul></div>
+            <div class="summary__block"><h4>의사소통 및 문서화</h4><ul class="dots"><li>Discord 기반 업무 소통</li><li>회의 진행 및 회의록 작성</li><li>주요 결정 사항 및 진행 과정 기록</li></ul></div>
+            <div class="summary__block"><h4>개발 및 품질 관리</h4><ul class="dots"><li>웹 서비스 기능 통합</li><li>미완성 기능 보완</li><li>전체 기능 테스트 및 오류 수정</li></ul></div>
+          </div>
+          <div class="gallery gallery--ops">
+            <figure class="shot"><img src="assets/img/p1-minutes.webp" alt="회의록" loading="lazy"><figcaption>회의록</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p1-schedule.webp" alt="프로젝트 일정" loading="lazy"><figcaption>프로젝트 일정</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p1-roles.webp" alt="역할 분담" loading="lazy"><figcaption>역할 분담</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p1-trouble">
+        <div class="trouble">
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-tool"/></svg><h5>웹 서비스 구조 개선</h5><span>경로 및 파일 구조</span></div>
+            <dl>
+              <dt>Problem</dt><dd>상대경로 차이로 인한 페이지 이동 및 CSS, 이미지 출력 오류</dd>
+              <dt>Action</dt><dd>BASE_URL 및 DIR 기반 공통 경로 체계 적용</dd>
+              <dt>Growth</dt><dd>시스템 구조 이해 및 코드 표준화 역량</dd>
+            </dl>
+          </article>
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-search"/></svg><h5>서비스 연동 및 오류 해결</h5><span>DB 연동 및 권한 관리</span></div>
+            <dl>
+              <dt>Problem</dt><dd>DB 연동 오류 및 로그인 세션·관리자 접근 조건 불일치</dd>
+              <dt>Action</dt><dd>DB 구조 통일, 세션 및 접근 권한 로직 수정 후 재검증</dd>
+              <dt>Growth</dt><dd>데이터 흐름 분석 및 기술적 문제 해결 역량</dd>
+            </dl>
+          </article>
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-users"/></svg><h5>프로젝트 운영 및 관리</h5><span>리더십 및 협업</span></div>
+            <dl>
+              <dt>Problem</dt><dd>팀원별 개발 진행 편차 및 작업물 통합의 어려움</dd>
+              <dt>Action</dt><dd>개발 진행 상황 확인, 미완성 기능 보완 및 전체 기능 검증</dd>
+              <dt>Growth</dt><dd>일정 관리 및 협업 과정의 위험 요소 파악</dd>
+            </dl>
+          </article>
+        </div>
+        <p class="takeaway">웹 서비스 구축부터 데이터베이스 연동, 기능 검증 및 취약점 분석까지 경험하며 시스템 전반에 대한 이해와 보안 관점의 문제 해결 역량을 강화하였습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="project project--alt" id="project2">
+  <div class="container">
+    <div class="project__head reveal">
+      <div class="project__label mono">Project 02</div>
+      <h2>기업 보안 인프라 구축 및 검증 프로젝트</h2>
+      <p class="project__sub">ESXi 기반 가상 기업 인프라 구축 · 보안 솔루션 적용 · 모의 공격 검증</p>
+      <ul class="meta">
+        <li><svg class="ic"><use href="#i-cal"/></svg>2026.09.28 – 2026.10.26</li>
+        <li><svg class="ic"><use href="#i-users"/></svg>7인 팀 프로젝트</li>
+        <li class="meta__lead"><svg class="ic"><use href="#i-flag"/></svg>Project Leader</li>
+      </ul>
+    </div>
+
+    <div class="project__summary reveal">
+      <figure class="shot shot--hero"><img src="assets/img/p2-topology.webp" alt="기업 보안 인프라 네트워크 구성도" loading="lazy"><figcaption>전체 네트워크 구성도 (DMZ / INTRA / OFFICE)</figcaption></figure>
+      <div class="summary">
+        <div class="summary__block">
+          <h4>프로젝트 개요</h4>
+          <p>ESXi 기반 가상 기업 인프라를 구축하고 보안 솔루션 적용 및 모의 공격을 통해 보안성과 가용성을 검증하는 프로젝트</p>
+        </div>
+        <div class="summary__cols">
+          <div class="summary__block">
+            <h4>주요 구현 기능</h4>
+            <ul class="dots"><li>가상화 기반 기업 인프라 구축</li><li>네트워크 분리 및 이중화 구성</li><li>방화벽 및 IDS/IPS 구성</li><li>로그 수집 및 모니터링</li></ul>
+          </div>
+          <div class="summary__block">
+            <h4>담당 역할 <span class="badge">조장</span></h4>
+            <ul class="dots"><li>ESXi 가상화 환경 구축 및 인프라 통합</li><li>VM 및 네트워크 구성 및 통신 검증</li><li>네트워크 및 서비스 모의 공격 수행</li><li>보안성 검증 및 결과 분석</li><li>프로젝트 일정 및 산출물 총괄</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs reveal" data-tabs>
+      <div class="tabs__list" role="tablist">
+        <button class="is-active" data-tab="p2-env">인프라 구성</button>
+        <button data-tab="p2-esxi">ESXi 가상화 환경</button>
+        <button data-tab="p2-net">방화벽 · 이중화</button>
+        <button data-tab="p2-attack">모의 공격 · 보안성 검증</button>
+        <button data-tab="p2-trouble">문제 해결 및 성장</button>
+      </div>
+
+      <div class="tabs__panel is-active" id="p2-env">
+        <div class="split">
+          <div class="stack-grid">
+            <div class="stack"><h5>Virtualization</h5><p class="stack__tech">VMware ESXi, VMware Workstation</p><ul class="dots"><li>가상 머신 및 가상 네트워크 구성</li></ul></div>
+            <div class="stack"><h5>Network</h5><p class="stack__tech">VyOS, VLAN, VRRP, Bonding</p><ul class="dots"><li>네트워크 분리 및 라우터 이중화</li></ul></div>
+            <div class="stack"><h5>Security</h5><p class="stack__tech">pfSense, CARP, Snort, Suricata</p><ul class="dots"><li>접근 제어 및 위협 탐지, 차단</li></ul></div>
+            <div class="stack"><h5>Server / Monitoring</h5><p class="stack__tech">Rocky Linux 9, MariaDB, ELK Stack</p><ul class="dots"><li>서버 서비스 및 로그 모니터링</li></ul></div>
+          </div>
+          <div class="gallery gallery--1">
+            <figure class="shot"><img src="assets/img/p2-guide.webp" alt="통합 설치 가이드" loading="lazy"><figcaption>통합 설치 가이드</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p2-checklist.webp" alt="프로젝트 기준표" loading="lazy"><figcaption>구축 점검 기준표</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p2-esxi">
+        <div class="split split--wide">
+          <div>
+            <div class="summary__block"><h4>가상화 환경 구축</h4><ul class="dots"><li>VMware ESXi 기반 가상화 환경 구성</li><li>서버 및 네트워크 장비 VM 구축</li></ul></div>
+            <div class="summary__block"><h4>네트워크 분리 및 VLAN 구성</h4><ul class="dots"><li>DMZ / INTRA / OFFICE 구역 분리</li><li>가상 스위치 및 VLAN 구성</li></ul></div>
+            <div class="summary__block"><h4>보안성을 고려한 환경 구성</h4><ul class="dots"><li>외부 공격망과 내부 네트워크 분리</li><li>네트워크 장비 및 서버 간 통신 검증</li></ul></div>
+          </div>
+          <div class="gallery gallery--vlan">
+            <figure class="shot"><img src="assets/img/p2-vlan.webp" alt="OFFICE VLAN 네트워크 토폴로지" loading="lazy"><figcaption>OFFICE VLAN 네트워크 토폴로지</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p2-portgroup.webp" alt="ESXi 포트 그룹 구성" loading="lazy"><figcaption>ESXi 포트 그룹 구성</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p2-net">
+        <div class="split split--wide">
+          <div>
+            <div class="summary__block"><h4>방화벽 구성</h4><ul class="dots"><li>pfSense 기반 네트워크 접근 제어</li><li>NAT 및 외부 서비스 공개 설정</li></ul></div>
+            <div class="summary__block"><h4>네트워크 이중화</h4><ul class="dots"><li>VyOS VRRP 및 Bonding 구성</li><li>pfSense CARP 기반 이중화</li></ul></div>
+            <div class="summary__block"><h4>가용성 검증</h4><ul class="dots"><li>Failover / Failback 테스트</li></ul>
+              <div class="highlight"><b class="mono">≈ 3s</b><span>통신 단절 후 VIP 승계 및 통신 복구 확인</span></div>
+            </div>
+          </div>
+          <div class="gallery gallery--1">
+            <figure class="shot"><img src="assets/img/p2-failover.webp" alt="Failover 테스트 ping 결과" loading="lazy"><figcaption>Failover 테스트 중 연속 ping 결과</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p2-carp.webp" alt="pfSense CARP 상태" loading="lazy"><figcaption>pfSense CARP Status · VIP MASTER 확인</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p2-attack">
+        <div class="split split--wide">
+          <div>
+            <div class="summary__block"><h4>모의 공격 수행</h4><ul class="dots"><li>Kali Linux 기반 공격 시나리오 수행</li><li>네트워크 및 웹 서비스 대상 공격 실습</li></ul></div>
+            <div class="summary__block"><h4>보안 솔루션 연동</h4><ul class="dots"><li>Snort / Suricata 기반 위협 탐지 환경</li><li>ELK Stack 기반 로그 수집 환경</li></ul></div>
+            <div class="summary__block"><h4>보안성 검증</h4><ul class="dots"><li>공격 시나리오별 보안 정책 점검</li><li>탐지 로그 및 보안 솔루션 동작 확인</li></ul></div>
+          </div>
+          <div class="gallery gallery--1">
+            <figure class="shot"><img src="assets/img/p2-suricata.webp" alt="pfSense Suricata 설정" loading="lazy"><figcaption>pfSense Suricata 인터페이스 설정</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p2-alerts.webp" alt="Suricata 탐지 로그" loading="lazy"><figcaption>공격 시나리오 수행 후 탐지 Alert 로그</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p2-trouble">
+        <div class="trouble">
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-server"/></svg><h5>인프라 통합</h5><span>네트워크 구조</span></div>
+            <dl>
+              <dt>Problem</dt><dd>외부 공격망의 우회 통신 문제</dd>
+              <dt>Action</dt><dd>가상 스위치 분리 및 통신 경로 재검증</dd>
+              <dt>Growth</dt><dd>네트워크 구조 분석 및 문제 해결</dd>
+            </dl>
+          </article>
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-search"/></svg><h5>보안성 검증</h5><span>공격 · 방어 관점</span></div>
+            <dl>
+              <dt>Problem</dt><dd>복합적인 인프라 환경의 보안 검증</dd>
+              <dt>Action</dt><dd>통신 검증 및 모의 공격 시나리오 수행</dd>
+              <dt>Growth</dt><dd>공격 및 방어 관점의 시스템 이해</dd>
+            </dl>
+          </article>
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-users"/></svg><h5>프로젝트 운영</h5><span>7인 팀 총괄</span></div>
+            <dl>
+              <dt>Problem</dt><dd>팀별 작업물 통합 및 일정 관리</dd>
+              <dt>Action</dt><dd>구축 환경 통합 및 산출물 정리 (프로젝트 기준표 생성)</dd>
+              <dt>Growth</dt><dd>프로젝트 관리 및 기술 문서화</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="project" id="project3">
+  <div class="container">
+    <div class="project__head reveal">
+      <div class="project__label mono">Project 03 <span class="live">진행 중</span></div>
+      <h2>Linux &amp; Windows 통합 취약점 진단 및 자동화 플랫폼</h2>
+      <p class="project__sub">OS 취약점 진단 자동화 및 결과 표준화</p>
+      <ul class="meta">
+        <li><svg class="ic"><use href="#i-cal"/></svg>2026.11.10 – 2026.12.08</li>
+        <li><svg class="ic"><use href="#i-users"/></svg>2인 팀 프로젝트</li>
+        <li class="meta__lead"><svg class="ic"><use href="#i-flag"/></svg>Project Leader</li>
+      </ul>
+    </div>
+
+    <div class="project__summary reveal">
+      <figure class="shot shot--hero"><img src="assets/img/p3-run.webp" alt="W_Check 진단 실행 화면" loading="lazy"><figcaption>W_Check 실행 및 진단 수행 화면</figcaption></figure>
+      <div class="summary">
+        <div class="summary__block">
+          <h4>프로젝트 개요</h4>
+          <p>KISA 2026 상세가이드를 기준으로 OS 취약점 진단을 자동화하고, 진단 결과와 판단 근거를 표준화된 형식으로 제공하는 플랫폼</p>
+        </div>
+        <div class="summary__cols">
+          <div class="summary__block">
+            <h4>주요 구현 및 개발 기능</h4>
+            <ul class="dots"><li>OS 취약점 자동 진단</li><li>진단 결과 및 판단 근거 출력</li><li>GUI 기반 진단 도구 구현</li><li>Ubuntu 기반 통합 관리 (예정)</li></ul>
+          </div>
+          <div class="summary__block">
+            <h4>담당 역할 <span class="badge">조장</span></h4>
+            <ul class="dots"><li>프로젝트 기획 및 진단 기준 분석</li><li>Windows 취약점 진단 로직 개발</li><li>W_Check GUI 구현</li><li>진단 결과 검증 및 일정 관리</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs reveal" data-tabs>
+      <div class="tabs__list" role="tablist">
+        <button class="is-active" data-tab="p3-env">시스템 구성</button>
+        <button data-tab="p3-auto">진단 자동화</button>
+        <button data-tab="p3-gui">W_Check 구현 · 검증</button>
+        <button data-tab="p3-trouble">문제 해결 및 성장</button>
+        <button data-tab="p3-road">고도화 계획</button>
+      </div>
+
+      <div class="tabs__panel is-active" id="p3-env">
+        <div class="split">
+          <div class="stack-grid">
+            <div class="stack"><h5>Environment</h5><p class="stack__tech">VMware Workstation, Windows Server 2022 / Ubuntu</p><ul class="dots"><li>가상 진단 환경 구축</li></ul></div>
+            <div class="stack"><h5>Development</h5><p class="stack__tech">PowerShell / VSCode, Windows Forms</p><ul class="dots"><li>진단 로직 및 GUI 개발</li></ul></div>
+            <div class="stack"><h5>Security</h5><p class="stack__tech">KISA 2026 상세가이드 · OS 취약점 진단</p><ul class="dots"><li>보안 점검 기준 적용</li></ul></div>
+            <div class="stack"><h5>Reporting</h5><p class="stack__tech">JSON / CSV, Ubuntu (예정)</p><ul class="dots"><li>결과 출력 및 통합 관리</li></ul></div>
+          </div>
+          <figure class="shot"><img src="assets/img/p3-arch.webp" alt="통합 진단 플랫폼 구성도" loading="lazy"><figcaption>Rocky Linux · Ubuntu · Windows Server 통합 진단 구성도</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p3-auto">
+        <div class="flow">
+          <div class="flow__step"><span class="mono">01</span><h5>취약점 진단 기준 분석</h5><ul class="dots"><li>KISA 2026 상세가이드 분석</li><li>Windows 점검 항목 선정</li></ul></div>
+          <svg class="ic flow__arrow"><use href="#i-arrow"/></svg>
+          <div class="flow__step"><span class="mono">02</span><h5>진단 로직 개발</h5><ul class="dots"><li>시스템 설정값 수집</li><li>양호 및 취약 자동 판정</li><li>수동 점검 항목 구분</li></ul></div>
+          <svg class="ic flow__arrow"><use href="#i-arrow"/></svg>
+          <div class="flow__step"><span class="mono">03</span><h5>진단 결과 표준화</h5><ul class="dots"><li>판정 결과 및 판단 근거 출력</li><li>JSON / CSV 결과 저장</li></ul></div>
+        </div>
+        <div class="gallery gallery--code">
+          <figure class="shot"><img src="assets/img/p3-code-1.webp" alt="진단 스크립트 구조" loading="lazy"><figcaption>항목별 진단 스크립트 구조</figcaption></figure>
+          <figure class="shot"><img src="assets/img/p3-code-2.webp" alt="진단 결과 파일" loading="lazy"><figcaption>진단 결과 파일 생성</figcaption></figure>
+          <figure class="shot"><img src="assets/img/p3-code-3.webp" alt="PowerShell 진단 로직" loading="lazy"><figcaption>PowerShell 진단 로직</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p3-gui">
+        <div class="split split--wide">
+          <div>
+            <div class="summary__block"><h4>GUI 기반 진단 도구 구현</h4><ul class="dots"><li>Windows Forms 기반 사용자 인터페이스</li><li>버튼을 통한 전체 취약점 진단 수행</li></ul></div>
+            <div class="summary__block"><h4>진단 결과 시각화</h4><ul class="dots"><li>양호, 취약, 수동 점검 항목 구분</li><li>항목별 상세 결과 및 판단 근거 제공</li><li>JSON / CSV 결과 저장 기능</li></ul></div>
+            <div class="summary__block"><h4>진단 결과 검증 <span class="badge badge--live">진행 중</span></h4><ul class="dots"><li>실제 시스템 설정값과 진단 결과 비교</li><li>팀원 간 교차 검증 및 진단 로직 개선</li></ul></div>
+          </div>
+          <div class="gallery gallery--2">
+            <figure class="shot"><img src="assets/img/p3-gui-1.webp" alt="W_Check 진단 결과 화면" loading="lazy"><figcaption>W_Check 진단 결과 목록</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p3-result.webp" alt="W_Check 항목별 결과" loading="lazy"><figcaption>양호 · 취약 · 수동 항목 구분</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p3-manual-1.webp" alt="수동 점검 항목 상세" loading="lazy"><figcaption>수동 점검 항목 상세 (W-01)</figcaption></figure>
+            <figure class="shot"><img src="assets/img/p3-manual-2.webp" alt="판단 근거 출력" loading="lazy"><figcaption>판단 근거 출력 (W-38)</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p3-trouble">
+        <div class="trouble">
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-book"/></svg><h5>진단 기준 분석</h5><span>보안 가이드 적용</span></div>
+            <dl>
+              <dt>Problem</dt><dd>보안 가이드의 정성적 판단 기준을 자동화 로직으로 구현</dd>
+              <dt>Action</dt><dd>항목별 판단 조건 분석 및 수동 점검 항목 구분</dd>
+              <dt>Growth</dt><dd>보안 기준 해석 및 취약점 분석 역량</dd>
+            </dl>
+          </article>
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-tool"/></svg><h5>진단 도구 개발</h5><span>자동화 및 오류 해결</span></div>
+            <dl>
+              <dt>Problem</dt><dd>문자 인코딩, 실행 경로 및 관리자 권한 문제</dd>
+              <dt>Action</dt><dd>오류 원인 분석 및 실행 환경 개선</dd>
+              <dt>Growth</dt><dd>스크립트 자동화 및 기술적 문제 해결 역량</dd>
+            </dl>
+          </article>
+          <article class="trouble__card">
+            <div class="trouble__top"><svg class="ic"><use href="#i-check"/></svg><h5>진단 결과 신뢰성</h5><span>표준화 및 검증</span></div>
+            <dl>
+              <dt>Problem</dt><dd>OS별 진단 방식 및 결과 형식의 차이</dd>
+              <dt>Action</dt><dd>결과 출력 형식 표준화 및 교차 검증 진행</dd>
+              <dt>Growth</dt><dd>진단 결과의 일관성 및 신뢰성 확보에 대한 이해</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+
+      <div class="tabs__panel" id="p3-road">
+        <div class="phase mono"><span>진단</span><span>조치</span><span>통합 관리</span></div>
+        <ol class="roadmap">
+          <li class="is-now"><span class="roadmap__step mono">STEP 01</span><span class="roadmap__state">진행 중</span><h5>진단 로직 검증</h5><p>팀원 간 교차 검증 및 진단 정확도 개선</p></li>
+          <li><span class="roadmap__step mono">STEP 02</span><span class="roadmap__state">예정</span><h5>EXE 실행 파일 배포</h5><p>별도 개발 환경 없이 클릭 한 번으로 취약점 진단</p></li>
+          <li><span class="roadmap__step mono">STEP 03</span><span class="roadmap__state">예정</span><h5>취약점 자동 조치</h5><p>사용자 승인 기반 보안 설정 변경 및 재점검</p></li>
+          <li><span class="roadmap__step mono">STEP 04</span><span class="roadmap__state">예정</span><h5>OS별 진단 결과 통합</h5><p>Ubuntu 기반 Windows 및 Linux 진단 결과 통합 관리</p></li>
+          <li><span class="roadmap__step mono">STEP 05</span><span class="roadmap__state">예정</span><h5>통합 플랫폼 검증</h5><p>진단, 조치, 결과 관리 기능의 연계 및 최종 검증</p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="training">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num mono">03</span>
+      <h2>Professional Training</h2>
+      <p>ESTsoft 인프라 보안 14기 · 실무 중심의 인프라 보안 역량 강화</p>
+    </div>
+    <div class="curri">
+      <article class="curri__card reveal">
+        <h3>시스템 및 네트워크</h3>
+        <p>기업 인프라 구축 및 운영 기술 학습</p>
+        <ul class="dots"><li>Linux 및 Windows Server</li><li>서버 서비스 구축 및 운영</li><li>네트워크 및 라우팅</li><li>데이터베이스 구축 및 관리</li><li>시스템 계정 및 권한 관리</li></ul>
+      </article>
+      <article class="curri__card reveal">
+        <h3>보안 인프라 및 클라우드</h3>
+        <p>보안성과 가용성을 고려한 환경 구성</p>
+        <ul class="dots"><li>방화벽 및 IDS/IPS</li><li>가상화 및 서버 이중화</li><li>Docker 및 Kubernetes</li><li>AWS 클라우드 환경 구축</li><li>Ansible 기반 인프라 자동화</li></ul>
+      </article>
+      <article class="curri__card reveal">
+        <h3>보안 위협 분석 및 대응</h3>
+        <p>다양한 보안 위협 분석 및 대응 기술 학습</p>
+        <ul class="dots"><li>웹, 시스템, 네트워크 모의해킹</li><li>디지털 포렌식</li><li>정적 및 동적 분석</li><li>어셈블리어 및 리버싱</li><li>로그 분석 및 모니터링</li></ul>
+      </article>
+      <article class="curri__card curri__card--wide reveal">
+        <h3>취약점 진단 및 보안 컨설팅</h3>
+        <p>보안 기준에 기반한 취약점 분석 및 개선 방안 학습</p>
+        <ul class="dots dots--2"><li>정보보호 관리체계(ISMS) 학습</li><li>스크립트 기반 취약점 진단 자동화</li><li>시스템 보안 정책 분석 및 설정</li><li>주요정보통신기반시설 취약점 진단 기준</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="university">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num mono">04</span>
+      <h2>University</h2>
+      <p>전공 학습과 다양한 활동을 통한 기술적 역량 확장</p>
+    </div>
+
+    <div class="overview reveal">
+      <div class="overview__item"><span class="mono">01</span><h4>보안 동아리</h4><p>정보보안 기술 학습 및 보안 분석 역량 강화</p><ul class="dots"><li>보안 동아리 운영진</li><li>웹 해킹 학습</li><li>디지털 포렌식 실습</li><li>CTF 문제 제작 지원</li><li>보안 논문, 기술 가이드 번역 및 분석</li></ul></div>
+      <div class="overview__item"><span class="mono">02</span><h4>전공 프로젝트</h4><p>전공 지식의 실무 적용 및 시스템 개발 역량 강화</p><ul class="dots"><li>사물인터넷(IoT) 프로젝트</li><li>Jekyll 활용 웹 구축</li><li>시스템 및 네트워크 실습</li><li>프로그래밍 실습</li></ul></div>
+      <div class="overview__item"><span class="mono">03</span><h4>학생회 활동</h4><p>조직 활동을 통한 소통 및 협업 역량 강화</p><ul class="dots"><li>학생회 활동</li><li>조직 운영 경험</li><li>구성원 간 의사소통</li><li>공동 업무 및 협업</li></ul></div>
+    </div>
+
+    <div class="sub-head reveal"><h3>Security Club <span class="mono">DEBUG</span></h3><p>보안 동아리 세부 활동</p></div>
+    <div class="club reveal">
+      <figure class="shot"><img src="assets/img/club-study.webp" alt="동아리 과제 수행 모습" loading="lazy"><figcaption><b>동아리 과제 수행</b>Oracle VM VirtualBox 기반 Ubuntu 22.04 실습 환경에서 구성원과 함께 보안 기술 학습 및 실습 과제 수행</figcaption></figure>
+      <figure class="shot"><img src="assets/img/club-recruit.webp" alt="동아리 신입 모집 카드뉴스" loading="lazy"><figcaption><b>신입 모집 카드뉴스</b>동아리 운영진으로서 신입 부원 모집을 위한 홍보 및 카드뉴스 제작 참여</figcaption></figure>
+      <figure class="shot"><img src="assets/img/club-notice.webp" alt="에브리타임 모집 공고" loading="lazy"><figcaption><b>에브리타임 모집 공고</b>교내 커뮤니티를 활용한 모집 공고 및 동아리 홍보 활동</figcaption></figure>
+    </div>
+
+    <div class="records reveal">
+      <a class="record" href="https://woori04.github.io/posts/%ED%8C%90%EB%A1%80-%EC%A1%B0%EC%82%AC/" target="_blank" rel="noopener">
+        <div class="record__img"><img src="assets/img/club-forensic.webp" alt="디지털 포렌식 학습 기록" loading="lazy"></div>
+        <div class="record__body"><h5>디지털 포렌식 학습</h5><span>학습 기록 보기 <svg class="ic"><use href="#i-ext"/></svg></span></div>
+      </a>
+      <a class="record" href="https://woori04.github.io/posts/NIST-SP-800-86/#%EB%85%BC%EB%AC%B8-%EA%B3%B5%EB%B6%80" target="_blank" rel="noopener">
+        <div class="record__img"><img src="assets/img/club-nist.webp" alt="NIST SP 800-86 분석 보고서" loading="lazy"></div>
+        <div class="record__body"><h5>NIST SP 800-86 분석 및 보고서 작성</h5><span>가이드 분석 자료 자세히 <svg class="ic"><use href="#i-ext"/></svg></span></div>
+      </a>
+      <a class="record" href="https://woori04.github.io/posts/GET,-POST-%EC%B0%A8%EC%9D%B4/" target="_blank" rel="noopener">
+        <div class="record__img"><img src="assets/img/club-web.webp" alt="웹 기술 및 보안 기초 학습 기록" loading="lazy"></div>
+        <div class="record__body"><h5>웹 기술 및 보안 기초 학습</h5><span>학습 기록 자세히 <svg class="ic"><use href="#i-ext"/></svg></span></div>
+      </a>
+      <a class="record" href="https://woori04.github.io/posts/%EB%8F%99%EC%95%84%EB%A6%AC/" target="_blank" rel="noopener">
+        <div class="record__img"><img src="assets/img/club-vm.webp" alt="가상화 환경 및 시스템 실습 기록" loading="lazy"></div>
+        <div class="record__body"><h5>가상화 환경 및 시스템 실습</h5><span>실습 내용 자세히 <svg class="ic"><use href="#i-ext"/></svg></span></div>
+      </a>
+    </div>
+
+    <div class="sub-head reveal"><h3>Academic Projects</h3><p>전공 지식을 활용한 시스템 개발 및 구현 경험</p></div>
+    <div class="acad">
+      <article class="acad__card reveal">
+        <div class="gallery gallery--1">
+          <figure class="shot"><img src="assets/img/bravo-1.webp" alt="Bravo Shooting GitHub 저장소" loading="lazy"><figcaption>GitHub 저장소</figcaption></figure>
+          <figure class="shot"><img src="assets/img/bravo-2.webp" alt="Bravo Shooting README" loading="lazy"><figcaption>프로젝트 README</figcaption></figure>
+        </div>
+        <div class="acad__body">
+          <h4>Bravo Shooting</h4>
+          <p class="acad__sub">Python 기반 슈팅 게임 개발 · 2024년 · 4인 팀 프로젝트</p>
+          <p>Python과 Pygame을 활용하여 대학 생활을 테마로 한 스테이지 기반 슈팅 게임 개발</p>
+          <div class="summary__cols">
+            <div class="summary__block"><h4>주요 구현 기능</h4><ul class="dots"><li>스테이지 전환 및 게임 진행 로직</li><li>일반 몬스터와 보스 몬스터 구분</li><li>적 객체별 체력 및 난이도 설정</li><li>캐릭터 자동 발사 기능</li></ul></div>
+            <div class="summary__block"><h4>담당 역할</h4><ul class="dots"><li>프로젝트 기반 코드 설계 및 개발</li><li>스테이지 전환 로직 구현</li><li>전체 코드 구조 점검 및 오류 수정</li><li>게임 실행 및 기능 검증</li></ul></div>
+          </div>
+          <a class="btn btn--line" href="https://github.com/woori04/pygame-bravo-shooting/tree/main" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub 프로젝트 및 소스 코드</a>
+        </div>
+      </article>
+      <article class="acad__card reveal">
+        <div class="gallery gallery--1">
+          <figure class="shot"><img src="assets/img/farm-overview.webp" alt="종종팜 프로젝트 개요" loading="lazy"><figcaption>프로젝트 개요</figcaption></figure>
+          <figure class="shot"><img src="assets/img/farm-result.webp" alt="종종팜 최종 결과물 및 시연" loading="lazy"><figcaption>최종 결과물 및 시연</figcaption></figure>
+        </div>
+        <div class="acad__body">
+          <h4>종종팜</h4>
+          <p class="acad__sub">임베디드 기반 스마트팜 · 2025년 · 2인 팀 프로젝트</p>
+          <p>아두이노 기반의 센서 및 제어 장치를 활용하여 식물의 생육 환경을 자동으로 관리하는 스마트팜 시스템 구현</p>
+          <div class="summary__cols">
+            <div class="summary__block"><h4>주요 구현 기능</h4><ul class="dots"><li>토양 수분 측정 및 자동 물 공급</li><li>LCD를 활용한 온도 및 토양 상태 출력</li><li>토양 수분 상태에 따른 LED 색상 제어</li><li>초음파 센서 기반 자동 문 개폐</li></ul></div>
+            <div class="summary__block"><h4>담당 역할 <span class="badge">2인 공동 수행</span></h4><ul class="dots"><li>시스템 설계</li><li>하드웨어 구성</li><li>제어 코드 작성 및 기능 검증</li></ul></div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="sub-head reveal"><h3>Student Council</h3><p>학생회 활동 및 협업 경험 (2023 – 2024)</p></div>
+    <div class="council reveal">
+      <div class="council__photos">
+        <figure class="shot"><img src="assets/img/council-1.webp" alt="학생회 활동 사진" loading="lazy"></figure>
+        <figure class="shot"><img src="assets/img/council-3.webp" alt="학생회 행사 사진" loading="lazy"></figure>
+        <figure class="shot"><img src="assets/img/council-2.webp" alt="학생회 활동 사진" loading="lazy"></figure>
+        <figure class="shot"><img src="assets/img/council-4.webp" alt="학생회 문서" loading="lazy"></figure>
+        <figure class="shot council__wide"><img src="assets/img/council-5.webp" alt="학생회 홍보물" loading="lazy"></figure>
+      </div>
+      <div class="council__text">
+        <div class="summary__block"><h4>학생회 활동</h4><ul class="dots"><li>학생회 구성원으로서 조직 활동 참여</li><li>학생회 공동 업무 수행</li></ul></div>
+        <div class="summary__block"><h4>소통 및 협업</h4><ul class="dots"><li>구성원 간 의견 공유 및 의사소통</li><li>공동의 목표를 위한 역할 수행</li></ul></div>
+        <div class="summary__block"><h4>활동을 통한 성장</h4><ul class="dots"><li>조직 내 책임감 및 협업 역량 강화</li><li>다양한 구성원과의 소통 능력 향상</li></ul></div>
+      </div>
+    </div>
+
+    <div class="sub-head reveal"><h3>Lessons Learned</h3><p>전공 학습 및 프로젝트 경험을 통한 기술적 성장</p></div>
+    <div class="trouble trouble--light">
+      <article class="trouble__card reveal">
+        <div class="trouble__top"><svg class="ic"><use href="#i-book"/></svg><h5>자기주도적 학습</h5><span>보안 동아리 [DEBUG]</span></div>
+        <dl>
+          <dt>Problem</dt><dd>해외 보안 기술 문서 및 생소한 보안 개념 이해</dd>
+          <dt>Action</dt><dd>기술 자료 조사, NIST 가이드 번역 및 핵심 내용 정리</dd>
+          <dt>Growth</dt><dd>기술 문서 분석 및 자기주도적 학습 능력</dd>
+        </dl>
+      </article>
+      <article class="trouble__card reveal">
+        <div class="trouble__top"><svg class="ic"><use href="#i-tool"/></svg><h5>기술적 문제 해결</h5><span>전공 프로젝트</span></div>
+        <dl>
+          <dt>Problem</dt><dd>게임 그래픽 적용 과정에서 발생한 충돌 오류</dd>
+          <dt>Action</dt><dd>색상과 텍스트를 활용한 대체 구현 및 핵심 기능 중심의 개발</dd>
+          <dt>Growth</dt><dd>기술적 제약을 고려한 대안 도출 및 우선순위 설정</dd>
+        </dl>
+      </article>
+      <article class="trouble__card reveal">
+        <div class="trouble__top"><svg class="ic"><use href="#i-users"/></svg><h5>협업 및 개발 역량</h5><span>팀 프로젝트</span></div>
+        <dl>
+          <dt>Problem</dt><dd>팀원별 개발 기능의 통합 및 전체 코드 관리</dd>
+          <dt>Action</dt><dd>역할 분담, 회의록 작성, 코드 구조 점검 및 기능 검증</dd>
+          <dt>Growth</dt><dd>협업 기반 개발 및 시스템 통합 역량</dd>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="highschool">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num mono">05</span>
+      <h2>High School</h2>
+      <p>기술에 대한 관심과 리더십의 시작, 첫 발돋움</p>
+    </div>
+
+    <div class="overview reveal">
+      <div class="overview__item"><span class="mono">01</span><h4>SW 동아리</h4><p>동아리 운영을 통한 리더십 및 협업 역량 형성</p><ul class="dots"><li>약 90명 규모의 SW 동아리 회장 활동</li><li>동아리 운영 및 활동 기획</li><li>구성원 간 의사소통</li></ul></div>
+      <div class="overview__item"><span class="mono">02</span><h4>IT 기술 탐구</h4><p>다양한 기술 탐구를 통한 정보보안 분야에 대한 관심 형성</p><ul class="dots"><li>사물인터넷(IoT) 기술 탐구</li><li>IoT 보안 위협 및 대응 방안</li><li>인공지능 기술 조사</li><li>빅데이터 침해 사례 조사</li></ul></div>
+      <div class="overview__item"><span class="mono">03</span><h4>교육 및 지식 공유</h4><p>학습한 지식의 전달을 통한 소통 및 정보 전달 역량 형성</p><ul class="dots"><li>SW 교육 자료 제작</li><li>후배 교육 및 학습 지원</li><li>기술 팸플릿 제작</li><li>카드뉴스 및 신문 제작</li></ul></div>
+    </div>
+
+    <div class="sub-head reveal"><h3>SW 동아리 활동 및 리더십</h3><p>학교생활기록부 동아리 활동 기록</p></div>
+    <div class="split split--wide reveal">
+      <div>
+        <div class="summary__block"><h4>동아리 운영</h4><ul class="dots"><li>약 90명 규모의 SW 동아리 회장</li><li>동아리 활동 기획 및 운영</li><li>구성원 간 의사소통 및 협업</li></ul></div>
+        <div class="summary__block"><h4>교육 및 지식 공유</h4><ul class="dots"><li>SW 관련 교육 자료 제작</li><li>후배 교육 및 학습 지원</li></ul></div>
+        <div class="summary__block"><h4>활동을 통한 성장</h4><ul class="dots"><li>조직 운영 및 리더십 역량 형성</li><li>기술적 지식 전달 능력 강화</li><li>공동의 목표를 위한 책임감 형성</li></ul></div>
+      </div>
+      <div class="gallery gallery--1">
+        <figure class="shot"><img src="assets/img/hs-record-1.webp" alt="학교생활기록부 동아리 활동 기록 1" loading="lazy"></figure>
+        <figure class="shot"><img src="assets/img/hs-record-2.webp" alt="학교생활기록부 동아리 활동 기록 2" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="sub-head reveal"><h3>IT 기술 탐구 및 콘텐츠 제작</h3><p>직접 조사하고 정리해 전달한 결과물</p></div>
+    <div class="contents reveal">
+      <article class="content-card">
+        <div class="content-card__imgs"><figure class="shot"><img src="assets/img/hs-iot-1.webp" alt="IoT 팸플릿 1" loading="lazy"></figure><figure class="shot"><img src="assets/img/hs-iot-2.webp" alt="IoT 팸플릿 2" loading="lazy"></figure></div>
+        <h5>IoT 팸플릿</h5><p class="content-card__sub">사물인터넷 / IoT 보안</p>
+        <ul class="dots"><li>사물인터넷 기술 및 활용 사례 조사</li><li>보안 위협 및 대응 방안 탐구</li></ul>
+      </article>
+      <article class="content-card">
+        <div class="content-card__imgs"><figure class="shot"><img src="assets/img/hs-ai.webp" alt="AI 카드뉴스" loading="lazy"></figure></div>
+        <h5>AI 카드뉴스</h5><p class="content-card__sub">인간의 한계, AI가 필수적인 이유</p>
+        <ul class="dots"><li>인공지능 기술의 필요성 탐구</li><li>AI 관련 카드뉴스 제작</li></ul>
+      </article>
+      <article class="content-card">
+        <div class="content-card__imgs"><figure class="shot"><img src="assets/img/hs-bigdata.webp" alt="Big Data 신문" loading="lazy"></figure></div>
+        <h5>Big Data 신문</h5><p class="content-card__sub">데이터 침해 사례 및 해결책</p>
+        <ul class="dots"><li>기업 데이터 침해 사례 조사</li><li>데이터 보호 및 대응 방안 탐구</li></ul>
+      </article>
+    </div>
+
+    <div class="sub-head reveal"><h3>활동 성과 및 성장 역량</h3></div>
+    <div class="growth">
+      <article class="growth__card reveal"><svg class="ic"><use href="#i-book"/></svg><h5>자기주도적 학습</h5><p class="growth__sub">IT 기술 및 정보보안 탐구</p><dl><dt>주요 경험</dt><dd>IoT, 인공지능, 빅데이터 기술 및 보안 위협 조사</dd><dt>성장 역량</dt><dd>새로운 기술을 스스로 탐구하고 학습하는 태도 형성</dd></dl></article>
+      <article class="growth__card reveal"><svg class="ic"><use href="#i-chat"/></svg><h5>기술 정보 전달</h5><p class="growth__sub">교육 및 콘텐츠 제작</p><dl><dt>주요 경험</dt><dd>교육 자료, 팸플릿, 카드뉴스 및 신문 제작</dd><dt>성장 역량</dt><dd>복잡한 기술 정보를 이해하기 쉽게 정리하고 전달하는 역량 형성</dd></dl></article>
+      <article class="growth__card reveal"><svg class="ic"><use href="#i-users"/></svg><h5>리더십 및 협업</h5><p class="growth__sub">동아리 운영 및 후배 교육</p><dl><dt>주요 경험</dt><dd>SW 동아리 회장 활동 및 구성원 학습 지원</dd><dt>성장 역량</dt><dd>책임감과 의사소통 능력, 함께 성장하는 자세 형성</dd></dl></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="vision">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num mono">06</span>
+      <h2>Career Vision</h2>
+      <p>핵심 역량 및 성장 방향</p>
+    </div>
+    <div class="vision">
+      <article class="vision__card reveal">
+        <h3>인프라 이해</h3>
+        <dl>
+          <dt>보유 경험</dt><dd>시스템 및 네트워크 구축 경험</dd>
+          <dt>핵심 역량</dt><dd>기업 인프라 구조와 운영 환경에 대한 이해</dd>
+          <dt>성장 목표</dt><dd>다양한 인프라 환경의 보안 위험 분석</dd>
+        </dl>
+      </article>
+      <article class="vision__card reveal">
+        <h3>보안 진단 및 분석</h3>
+        <dl>
+          <dt>보유 경험</dt><dd>취약점 분석 및 진단 자동화 경험</dd>
+          <dt>핵심 역량</dt><dd>보안 기준 해석 및 기술적 문제 해결</dd>
+          <dt>성장 목표</dt><dd>체계적인 보안 진단 및 개선 방안 제시</dd>
+        </dl>
+      </article>
+      <article class="vision__card reveal">
+        <h3>소통 및 문서화</h3>
+        <dl>
+          <dt>보유 경험</dt><dd>프로젝트 리딩 및 기술 문서 작성 경험</dd>
+          <dt>핵심 역량</dt><dd>기술적 내용을 체계적으로 정리하고 전달</dd>
+          <dt>성장 목표</dt><dd>고객 환경에 적합한 보안 개선 방향 전달</dd>
+        </dl>
+      </article>
+    </div>
+
+    <div class="sub-head reveal"><h3>Growth Roadmap</h3><p>입사 후 단계별 성장 계획</p></div>
+    <ol class="path">
+      <li class="reveal"><span class="path__no mono">01</span><h4>입사 초기</h4><ul class="checks"><li>보안 컨설팅 업무 프로세스 이해</li><li>다양한 고객사 인프라 환경 학습</li><li>취약점 진단 및 보고서 작성 역량 강화</li></ul></li>
+      <li class="reveal"><span class="path__no mono">02</span><h4>실무 역량 강화</h4><ul class="checks"><li>시스템 및 네트워크 보안 전문성 강화</li><li>보안 위험 분석 및 개선 방안 도출</li><li>고객 환경을 고려한 컨설팅 수행</li></ul></li>
+      <li class="reveal"><span class="path__no mono">03</span><h4>장기 성장 목표</h4><ul class="checks"><li>복합적인 보안 문제의 근본 원인 분석</li><li>실효성 있는 보안 개선 방안 제시</li><li>고객과 동료에게 신뢰받는 전문가로 성장</li></ul></li>
+    </ol>
+  </div>
+</section>
+
+<section class="closing" id="contact">
+  <div class="hero__grid"></div>
+  <div class="container closing__inner reveal">
+    <p class="eyebrow mono">Thank you</p>
+    <h2>전문성을 갖추고, 신뢰를 쌓으며,<br>함께 성장하는 <em>A자형 인재</em></h2>
+    <p class="closing__text">끊임없는 학습과 도전을 통해 전문성을 높이고, 책임감과 올바른 가치관을 바탕으로 신뢰를 쌓으며, 동료와 함께 더 나은 보안 환경을 만들어가는 보안 전문가로 성장하겠습니다.</p>
+    <div class="closing__links">
+      <a href="mailto:oy699111@gmail.com" class="btn btn--primary"><svg class="ic"><use href="#i-mail"/></svg>oy699111@gmail.com</a>
+      <a href="tel:01046035306" class="btn btn--ghost"><svg class="ic"><use href="#i-phone"/></svg>010-4603-5306</a>
+      <a href="https://github.com/woori04" target="_blank" rel="noopener" class="btn btn--ghost"><svg class="ic"><use href="#i-github"/></svg>GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container"><p>© 2026 Kim Woori. Security Consultant Portfolio.</p><a href="#top" class="mono">↑ Top</a></div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" id="lbClose" aria-label="닫기">×</button>
+  <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="이전">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="다음">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
